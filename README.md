@@ -13,9 +13,13 @@ Perfect for large networks that want scalable server list presentation without c
 ## 🚀 What This Plugin Does
 
 ✔ Increases **displayed max slots**
+
 ✔ Updates automatically as players join/leave
+
 ✔ Works at **proxy level (AquaRelay)**
+
 ✔ No backend server edits required
+
 ✔ Zero performance impact
 
 ---
@@ -90,9 +94,13 @@ extra-slots: 100
 ## 💡 Best Use Cases
 
 ✨ Network hubs
+
 ✨ Lobby servers
+
 ✨ Large public servers
+
 ✨ Marketing presentation
+
 ✨ Avoid “Server Full” appearance
 
 ---
